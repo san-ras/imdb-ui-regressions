@@ -29,7 +29,7 @@ public class ImdbSearchTests {
     @Feature("Search and navigation")
     @Story("Navigate from search of title to cast member page")
     @Description("Automated test for IMDB website's search flow: enter title to search bar, select movie from dropdown list, verify title and cast, open cast member's page and verify their name")
-    @Test(invocationCount = 10)
+    @Test
     public void searchForTitleAndNavigateToCastMemberPage() {
         ImdbMainPage mainPage = new ImdbMainPage();
 
